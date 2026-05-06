@@ -1,0 +1,74 @@
+Key Insights – Financial Analysis Dashboard
+1. Strong Overall Business Growth
+
+The analysis shows a significant increase in both sales and profit compared to the previous year.
+
+Sales increased by approximately +249%
+Profit increased by approximately +235%
+
+This indicates strong business expansion, although profit growth is slightly lower than sales growth, suggesting potential margin pressure.
+
+2. Profitability Varies Across Customer Segments
+
+Profit margins differ significantly between customer segments:
+
+Midmarket shows the highest profitability
+Small Business has comparatively lower margins
+
+This suggests that not all segments contribute equally to profitability, and resource allocation should focus on higher-margin segments.
+
+3. Country-Level Performance Differences
+
+The analysis reveals variation in performance across countries:
+
+Countries like Canada and France show high order volumes
+Germany demonstrates relatively strong profit margins
+
+This indicates an opportunity to balance volume vs. profitability strategies across regions.
+
+4. Discount Strategy Impacts Profitability
+
+The relationship between discounts and profit margin is not linear:
+
+Higher discounts do not consistently lead to higher sales or profit
+Some segments with high discounts show lower margins
+
+This suggests that discount strategies should be optimized to avoid unnecessary margin loss.
+
+5. Product Concentration (Top Performers)
+
+A small number of products (Top 3) contribute a significant share of total sales.
+
+This indicates:
+
+Strong product concentration
+Opportunity to leverage top-performing products
+Potential risk if dependency on few products increases
+6. Sales Trends Over Time
+
+Time-series analysis shows fluctuations in sales across months, with periods of strong growth.
+
+This suggests: 
+
+- Possible seasonality
+- Need for better demand forecasting and planning
+
+Business Recommendations
+
+Based on the analysis, the following actions are recommended:
+
+Focus on high-margin customer segments (e.g. Midmarket)
+Optimize discount strategies to protect profitability
+Invest in and promote top-performing products
+Develop region-specific strategies balancing volume and margin
+Improve forecasting and planning based on sales trends
+
+*Conclusion*
+
+This dashboard demonstrates how data can be used to:
+
+- Identify performance drivers
+- Detect inefficiencies
+- Support data-driven decision-making
+
+The analysis highlights the importance of combining technical data analysis with business understanding to generate actionable insights.
