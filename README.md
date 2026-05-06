@@ -32,6 +32,7 @@ This project presents a business intelligence dashboard analyzing financial perf
 <img width="897" height="515" alt="Screenshot 2026-05-06 at 13 16 35" src="https://github.com/user-attachments/assets/00f6bd6c-28df-4c98-ad0b-651959e303bd" />
 
 
+
 *Business Value*
 
 This dashboard enables stakeholders to:
